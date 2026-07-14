@@ -1,0 +1,30 @@
+# Rust
+/target/
+**/target/
+**/*.rs.bk
+Cargo.lock
+
+# WASM build
+pkg/
+**/pkg/
+
+# Node (si agregas demos JS)
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.pem
+*.key
+secrets/
+secrets.local/
+*.local
+
+# Logs
+*.log

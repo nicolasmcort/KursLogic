@@ -1,0 +1,108 @@
+[
+  {
+    "codigo": 1000001,
+    "nombre": "Cálculo diferencial (demo)",
+    "creditos": 4,
+    "prioridad": 8,
+    "orden_lista": 0,
+    "grupos": [
+      {
+        "numero": 1,
+        "cupos_disponibles": 25,
+        "sesiones": [
+          {
+            "componente": "Teorica",
+            "dia": "Lunes",
+            "hora_inicio_minutos": 480,
+            "duracion_minutos": 120,
+            "profesor": "Prof. Demo A",
+            "salon": "401-101"
+          },
+          {
+            "componente": "Teorica",
+            "dia": "Miercoles",
+            "hora_inicio_minutos": 480,
+            "duracion_minutos": 120,
+            "profesor": "Prof. Demo A",
+            "salon": "401-101"
+          }
+        ]
+      },
+      {
+        "numero": 2,
+        "cupos_disponibles": 18,
+        "sesiones": [
+          {
+            "componente": "Teorica",
+            "dia": "Martes",
+            "hora_inicio_minutos": 600,
+            "duracion_minutos": 120,
+            "profesor": "Prof. Demo B",
+            "salon": "401-202"
+          },
+          {
+            "componente": "Teorica",
+            "dia": "Jueves",
+            "hora_inicio_minutos": 600,
+            "duracion_minutos": 120,
+            "profesor": "Prof. Demo B",
+            "salon": "401-202"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "codigo": 1000002,
+    "nombre": "Álgebra lineal (demo)",
+    "creditos": 3,
+    "prioridad": 7,
+    "orden_lista": 1,
+    "grupos": [
+      {
+        "numero": 1,
+        "cupos_disponibles": 30,
+        "sesiones": [
+          {
+            "componente": "Teorica",
+            "dia": "Martes",
+            "hora_inicio_minutos": 480,
+            "duracion_minutos": 90,
+            "profesor": "Prof. Demo C",
+            "salon": "405-301"
+          },
+          {
+            "componente": "Teorica",
+            "dia": "Jueves",
+            "hora_inicio_minutos": 480,
+            "duracion_minutos": 90,
+            "profesor": "Prof. Demo C",
+            "salon": "405-301"
+          }
+        ]
+      },
+      {
+        "numero": 2,
+        "cupos_disponibles": 12,
+        "sesiones": [
+          {
+            "componente": "Teorica",
+            "dia": "Lunes",
+            "hora_inicio_minutos": 840,
+            "duracion_minutos": 90,
+            "profesor": "Prof. Demo D",
+            "salon": "405-110"
+          },
+          {
+            "componente": "Teorica",
+            "dia": "Viernes",
+            "hora_inicio_minutos": 840,
+            "duracion_minutos": 90,
+            "profesor": "Prof. Demo D",
+            "salon": "405-110"
+          }
+        ]
+      }
+    ]
+  }
+]

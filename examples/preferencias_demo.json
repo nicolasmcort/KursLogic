@@ -1,0 +1,16 @@
+{
+  "top_k": 10,
+  "max_nodos_explorados": 100000,
+  "franja_preferida": "manana",
+  "requerir_cupo": true,
+  "min_materias": 2,
+  "min_creditos": 6,
+  "max_materias": 8,
+  "max_creditos": 24,
+  "peso_profesor": 5,
+  "peso_franja": 7,
+  "peso_dia": 3,
+  "peso_huecos": 6,
+  "peso_balance": 4,
+  "peso_cupos": 2
+}
